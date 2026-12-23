@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quiet Web Design"
+  short_description: "Design and review polished dashboards, web apps, and sites"
+  default_prompt: "Use $quiet-web-design to apply my design philosophy from layout and theme through implementation and visual QA."
